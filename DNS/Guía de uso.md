@@ -11,4 +11,5 @@ El DNS (Domain Name System) es el traductor que facilita a las personas buscar s
 
 # Nuestro servidor DNS y DHCP
 
-Vamos a utilizar 
+Vamos a utilizar DNSMASQ una herramienta gratuita y ligera con DHCP y DNS en el mismo programa.
+<img src=../imagenes/
