@@ -34,4 +34,4 @@ dhcp-range=192.168.67.50,192.168.67.100,255.255.255.0,12h
 ````
 Nuestra red será 192.168.67.0 y nuestro rango de IP será de .50 a .100, con la mascará 255.255.255.0.
 
-Y para habilitar el servidor DNS entramos en /etc/hosts
+Y para habilitar el servidor DNS entramos en `/etc/hosts`
