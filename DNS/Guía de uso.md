@@ -11,5 +11,20 @@ El DNS (Domain Name System) es el traductor que facilita a las personas buscar s
 
 # Nuestro servidor DNS y DHCP
 
-Vamos a utilizar DNSMASQ una herramienta gratuita y ligera con DHCP y DNS en el mismo programa.
-<img src=../imagenes/dnsmasq.png>
+Vamos a utilizar DNSMASQ una herramienta libre y ligera con DHCP y DNS en el mismo programa, también ofrece TFTP y arranque PXE, pensada para redes pequeñas y medianas.
+
+El DNS dispone de cache para búsquedas recientes, para reducir tiempo de latencía.
+
+Servidor DHCP IPv4 e IPv6 con reservas de MAC y configuración de la gateway y el DNS.
+
+El servidor TFTP para transferir archivos ligeros y PXE para encender equipos por la red "netboot".
+<br><div align=center><img src="../imagenes/dnsmasq.png" width="200"></div>
+
+
+Vamos a utilizar un Ubuntu server con 2 CPU y 4GB de ram. 
+
+Primero instalamos el dnsmasq con el siguiente comando
+```bash
+sudo apt install dnsmasq -y
+```
+
