@@ -21,8 +21,11 @@ Servidor DHCP IPv4 e IPv6 con reservas de MAC y configuración de la gateway y e
 El servidor TFTP para transferir archivos ligeros y PXE para encender equipos por la red "netboot".
 <br><div align=center><img src="../imagenes/dnsmasq.png" width="200"></div>
 
+### Detalles de la maquina
 
 Vamos a utilizar un Ubuntu server con 2 CPU y 4GB de ram. 
+
+## Configuración de los servicios
 
 Primero instalamos el dnsmasq con el siguiente comando
 ```bash
