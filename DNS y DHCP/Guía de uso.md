@@ -10,6 +10,7 @@ El DNS (Domain Name System) es el traductor que facilita a las personas buscar s
 - **Servidor recursivo**: Es el que recibe tu petición para resolver un nombre, y desde ahí "pregunta" a los demás servidores hasta completar la resolución. O también pueden darte la respuesta si la tienen guardada en caché por otra resolución hecha hace poco tiempo.
 
 # Nuestro servidor DNS y DHCP
+Le asignaremos la IP 192.168.67.20 a este servidor.
 
 Vamos a utilizar DNSMASQ una herramienta libre y ligera con DHCP y DNS en el mismo programa, también ofrece TFTP y arranque PXE, pensada para redes pequeñas y medianas.
 
@@ -32,6 +33,7 @@ Para hablilitar el servidor DHCP entramos en `/etc/dnsmasq.conf` y modifica con 
 # Configuración del DHCP
 dhcp-range=192.168.67.50,192.168.67.100,255.255.255.0,12h
 ````
-Nuestra red cerrada con los servicios tendrá la IP será 192.168.67.0 y nuestro rango de IP será de .50 a .100, con la mascará 255.255.255.0, las otras dos redes, la del DMZ y la de backups serán la 192.168.68.0 y 192.168.69.0.
+Nuestra red cerrada con los servicios tendrá la IP será 192.168.67.0 y nuestro rango de IP será de .50 a .100, con la mascará 255.255.255.0, las otras dos redes, la del DMZ y la de backups serán la 192.168.68.0 y 192.168.69.0, con IP fijas.
 
 Y para habilitar el servidor DNS entramos en `/etc/hosts`
+
