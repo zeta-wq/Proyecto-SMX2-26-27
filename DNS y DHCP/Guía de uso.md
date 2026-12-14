@@ -35,5 +35,34 @@ dhcp-range=192.168.67.50,192.168.67.100,255.255.255.0,12h
 ````
 Nuestra red cerrada con los servicios tendrá la IP será 192.168.67.0 y nuestro rango de IP será de .50 a .100, con la mascará 255.255.255.0, las otras dos redes, la del DMZ y la de backups serán la 192.168.68.0 y 192.168.69.0, con IP fijas.
 
-Y para habilitar el servidor DNS entramos en `/etc/hosts`
+Y para habilitar el servidor DNS en el mismo archivo escribimos nuestro servidor DNS, el dominio, los servidores externos, el cache y los registros de las 3 redes.
+````bash
+# DNS
+listen-address=127.0.0.1
+listen-address=192.168.67.20
 
+domain=zetavision.local
+local=/zetavision.local/
+
+domain-needed
+bogus-priv
+
+# DNS externos
+no-resolv
+server=1.1.1.1
+server=8.8.8.8
+
+# CACHE
+cache-size=10000
+
+
+# REGISTROS DNS - LAN 67
+host-record=dns.zetavision.local,192.168.67.20
+
+
+# REGISTROS DNS - LAN 68
+host-record=web.zetavision.local,192.168.68.10
+host-record=database.zetavision.local,192.168.68.20
+host-record=dmz.zetavision.local,192.168.68.30
+
+````
