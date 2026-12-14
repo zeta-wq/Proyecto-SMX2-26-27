@@ -32,6 +32,6 @@ Para hablilitar el servidor DHCP entramos en `/etc/dnsmasq.conf` y modifica con 
 # Configuración del DHCP
 dhcp-range=192.168.67.50,192.168.67.100,255.255.255.0,12h
 ````
-Nuestra red será 192.168.67.0 y nuestro rango de IP será de .50 a .100, con la mascará 255.255.255.0.
+Nuestra red cerrada con los servicios tendrá la IP será 192.168.67.0 y nuestro rango de IP será de .50 a .100, con la mascará 255.255.255.0, las otras dos redes, la del DMZ y la de backups serán la 192.168.68.0 y 192.168.69.0.
 
 Y para habilitar el servidor DNS entramos en `/etc/hosts`
